@@ -1,0 +1,11 @@
+{
+  "key.category.donutpulse.main": "DonutPulse",
+  "key.donutpulse.open_gui": "GUI oeffnen",
+  "key.donutpulse.afk": "AFK Mode an/aus",
+  "key.donutpulse.inventory": "Inventory Monitor",
+  "key.donutpulse.chatalerts": "Chat Alerts",
+  "key.donutpulse.autopay": "Auto Pay",
+  "key.donutpulse.mining": "Mining Mode",
+  "key.donutpulse.farm": "Farm / Performance Saver",
+  "key.donutpulse.status": "Status-Update"
+}

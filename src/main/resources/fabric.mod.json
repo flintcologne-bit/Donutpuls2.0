@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpulse",
+  "version": "${version}",
+  "name": "DonutPulse",
+  "description": "Clientseitiges Modulsystem: Status-Update, Auto Pay, Farm/Performance Saver, Mining Mode, AFK Mode, Chat Alerts, Inventory Monitor.",
+  "authors": ["DonutPulse"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.donutpulse.DonutPulseClient"] },
+  "mixins": [ { "config": "donutpulse.mixins.json", "environment": "client" } ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

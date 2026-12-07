@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "dev.donutpulse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "BlockEntityRenderDispatcherMixin",
+    "EntityRenderDispatcherMixin",
+    "FramerateLimitTrackerMixin",
+    "PistonHeadRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
